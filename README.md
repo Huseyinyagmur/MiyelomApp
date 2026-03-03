@@ -29,10 +29,9 @@ Uygulamanın çalışır haldeki kısa demo videosunu (YouTube Shorts) aşağıd
 
 ## 📦 APK Dosyası
 
-Uygulamanın derlenmiş Android APK dosyasına projenin içindeki `APK` klasöründen ulaşabilirsiniz.
+Uygulamanın derlenmiş Android APK dosyası (boyutu nedeniyle) Google Drive üzerine yüklenmiştir. Uygulamayı Android cihazınızda test etmek için aşağıdaki bağlantıdan güvenle indirebilirsiniz:
 
-**Dosya yolu:**  
-`./APK/Huseyin_MiyelomApp.apk`
+👉 [Huseyin_MiyelomApp.apk Dosyasını İndirmek İçin Tıklayın](https://drive.google.com/file/d/1-0jVsdNiVIZODe-7_ItYBr2w_xmK1-0A/view?usp=sharing)
 
 ---
 
