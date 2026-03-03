@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "308879131533",
+    "project_id": "mmsaglikliyasam2",
+    "storage_bucket": "mmsaglikliyasam2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:308879131533:android:1e51d6ff88f69d85a933c4",
+        "android_client_info": {
+          "package_name": "com.miyelomapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyoh-Ates5MHx7v36AcCB-9GZ2ONJVBGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
